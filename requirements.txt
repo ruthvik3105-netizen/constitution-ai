@@ -1,0 +1,14 @@
+# LLM
+groq
+ 
+# Embeddings
+sentence-transformers
+ 
+# Vector database
+chromadb
+ 
+# UI
+streamlit
+ 
+# Utilities
+python-dotenv
